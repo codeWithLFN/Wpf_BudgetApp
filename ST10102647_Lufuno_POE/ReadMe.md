@@ -1,9 +1,8 @@
-# Personal budget program
+# Personal budget program — historical coursework notes
 
-Individuals might use this project as a tool for budgeting. As a result, people should have a better understanding of their potential issues. In order for the 
-program to generate an accurate report, users will be needed to provide their information.
+These notes describe the original coursework requirements and example inputs. For the current WPF solution and how to run it, see the [repository README](../README.md). The sample below is historical and has not been independently recalculated.
 
-## how does the program work
+## How the original program works
 
 Users will be asked to enter their gross monthly income after deductions into the software. Then they enter their monthly tax deduction estimate. The users will next 
 be asked to enter their monthly expenses under the following headings: groceries, water and electricity, travel costs (including gasoline), cell phones and telephones, and other expenses.
@@ -21,8 +20,8 @@ The program's main purpose, as I explained to Siphiwe when I told him he needed 
 financial concerns. He couldn't tell if he was in financial difficulty without data, let alone what he could do to improve his condition if he was. As a result,
 I'll be developing an app for setting personal budgets.
 
-## Tests(how to compile the program)
-```bash
+## Historical sample input and output
+```text
 Enter Gross monthly Income(b4 Deduction)?
 55000
 Enter estimated tax deducted?
